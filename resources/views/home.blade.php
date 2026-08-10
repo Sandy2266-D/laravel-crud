@@ -3,7 +3,7 @@
 @section('content')
     <div class="card">
 
-        <h1>Welcome to Laravel CRUD! 🚀</h1>
+        <h1>Welcome to Laravel CRUD! </h1>
         <p>Simple Product Management System</p>
 
         <br>
